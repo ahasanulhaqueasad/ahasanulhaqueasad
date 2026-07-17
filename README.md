@@ -67,14 +67,6 @@ I'm always open to collaborating on **Frontend Projects** and building amazing w
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ahasanulhaqueasad&hide_border=true&theme=radical" alt="GitHub Streak" />
-</p>
-
----
-
 ## 🙏 Career Dua / Prayer
 
 > “O Allah, guide me to knowledge that benefits me, give me success in my career, make my work easy, and help me use my skills to benefit others. Grant me sincerity in learning and working, and open doors of opportunities that lead me to growth, success, and halal income. Ameen.”  
